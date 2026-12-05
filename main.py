@@ -28,6 +28,9 @@ def main() -> None:
         written = f.read()
     if written != LINE:
         raise SystemExit("entry.txt on disk does not match the line")
+    # Surface the entry on stdout: a local run is otherwise silent,
+    # and the line is the whole point of the program.
+    print(LINE)
 
 
 if __name__ == "__main__":
